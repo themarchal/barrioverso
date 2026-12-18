@@ -1,3 +1,11 @@
 {
-  "reels": []
+  "reels": [
+    {
+      "id": "leccion-2-estudio-verso",
+      "video": "https://raw.githubusercontent.com/themarchal/barrioverso/cola-reels/videos/leccion-2-estudio-verso.mp4",
+      "pie": "Personajes que no se parecen a nadie. Tira los dados y mira quién sale.\nComenta ESTUDIO y te mando el enlace por privado.\n— By Barrio Verso\n\nCharacters that look like nobody. Roll the dice and see who shows up.\nComment ESTUDIO and I'll send you the link by DM.\n\n#barrioverso #estudioverso #caracter #ia #filmmaking",
+      "portada_ms": 10400,
+      "hora": "2026-12-18T18:50:00+01:00"
+    }
+  ]
 }
